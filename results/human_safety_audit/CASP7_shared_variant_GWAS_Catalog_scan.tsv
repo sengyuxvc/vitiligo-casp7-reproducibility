@@ -1,0 +1,4 @@
+variant	source_role	trait	trait_uri	p_value	beta	odds_ratio	registry_status
+rs4353229	shared skin-eQTL/vitiligo signal in two primary skin analyses	level of caspase-7 in blood serum	http://purl.obolibrary.org/obo/OBA_2040409	5e-62	0.11297971		association returned
+rs3814231	shared TwinsUK skin-eQTL/vitiligo replication signal	vitiligo	http://purl.obolibrary.org/obo/MONDO_0008661	4e-08		1.23	association returned
+rs34394259	shared CD4-T-cell eQTL/vitiligo signal						no record returned / HTTP 404

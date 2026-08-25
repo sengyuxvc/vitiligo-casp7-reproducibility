@@ -1,0 +1,1 @@
+PASS: metadata, probes, and preprocessing were frozen before effect analysis.

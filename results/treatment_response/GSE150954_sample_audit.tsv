@@ -1,0 +1,25 @@
+gsm	sample_title	treatment	cell_source	numeric_label
+GSM4594203	V_Untreated_1_MCBG	Untreated	Melanocytes	1
+GSM4594204	V_Untreated_7_MCBG	Untreated	Melanocytes	7
+GSM4594205	V_Untreated_2_MCBG	Untreated	Melanocytes	2
+GSM4594206	V_Untreated_8_MCBG	Untreated	Melanocytes	8
+GSM4594207	V_Untreated_3_MCBG	Untreated	Melanocytes	3
+GSM4594208	V_Untreated_4_MCBG	Untreated	Melanocytes	4
+GSM4594209	V_Treated_8_MCBG	NBUVB-Treated for 3-6 months	Melanocytes	8
+GSM4594210	V_Treated_9_MCBG	NBUVB-Treated for 3-6 months	Melanocytes	9
+GSM4594211	V_Treated_7_MCBG	NBUVB-Treated for 3-6 months	Melanocytes	7
+GSM4594212	V_Treated_1_MCBG	NBUVB-Treated for 3-6 months	Melanocytes	1
+GSM4594213	V_Treated_10_MCBG	NBUVB-Treated for 3-6 months	Melanocytes	10
+GSM4594214	V_Treated_2_MCBG	NBUVB-Treated for 3-6 months	Melanocytes	2
+GSM4594215	V_Untreated_1_KCBG	Untreated	Keratinocytes	1
+GSM4594216	V_Untreated_7_KCBG	Untreated	Keratinocytes	7
+GSM4594217	V_Untreated_2_KCBG	Untreated	Keratinocytes	2
+GSM4594218	V_Untreated_8_KCBG	Untreated	Keratinocytes	8
+GSM4594219	V_Untreated_3_KCBG	Untreated	Keratinocytes	3
+GSM4594220	V_Untreated_4_KCBG	Untreated	Keratinocytes	4
+GSM4594221	V_Treated_8_KCBG	NBUVB-Treated for 3-6 months	Keratinocytes	8
+GSM4594222	V_Treated_9_KCBG	NBUVB-Treated for 3-6 months	Keratinocytes	9
+GSM4594223	V_Treated_7_KCBG	NBUVB-Treated for 3-6 months	Keratinocytes	7
+GSM4594224	V_Treated_1_KCBG	NBUVB-Treated for 3-6 months	Keratinocytes	1
+GSM4594225	V_Treated_10_KCBG	NBUVB-Treated for 3-6 months	Keratinocytes	10
+GSM4594226	V_Treated_2_KCBG	NBUVB-Treated for 3-6 months	Keratinocytes	2

@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="510.23622pt" height="244.488189pt" viewBox="0 0 510.23622 244.488189" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-08-25T16:31:43.117752</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 244.488189 
+L 510.23622 244.488189 
+L 510.23622 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 20.026772 134.448945 
+L 92.735433 134.448945 
+Q 98.552126 134.448945 98.552126 131.632441 
+L 98.552126 47.137323 
+Q 98.552126 44.320819 92.735433 44.320819 
+L 20.026772 44.320819 
+Q 14.210079 44.320819 14.210079 47.137323 
+L 14.210079 131.632441 
+Q 14.210079 134.448945 20.026772 134.448945 
+z
+" clip-path="url(#p2650e4f717)" style="fill: #327a4c; fill-opacity: 0.11; stroke: #327a4c; stroke-width: 1.05; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 118.183465 134.448945 
+L 190.892126 134.448945 
+Q 196.708819 134.448945 196.708819 131.632441 
+L 196.708819 47.137323 
+Q 196.708819 44.320819 190.892126 44.320819 
+L 118.183465 44.320819 
+Q 112.366772 44.320819 112.366772 47.137323 
+L 112.366772 131.632441 
+Q 112.366772 134.448945 118.183465 134.448945 
+z
+" clip-path="url(#p2650e4f717)" style="fill: #64748b; fill-opacity: 0.11; stroke: #64748b; stroke-width: 1.05; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 216.340157 134.448945 
+L 289.048819 134.448945 
+Q 294.865512 134.448945 294.865512 131.632441 
+L 294.865512 47.137323 
+Q 294.865512 44.320819 289.048819 44.320819 
+L 216.340157 44.320819 
+Q 210.523465 44.320819 210.523465 47.137323 
+L 210.523465 131.632441 
+Q 210.523465 134.448945 216.340157 134.448945 
+z
+" clip-path="url(#p2650e4f717)" style="fill: #b64a4a; fill-opacity: 0.11; stroke: #b64a4a; stroke-width: 1.05; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 314.49685 134.448945 
+L 387.205512 134.448945 
+Q 393.022205 134.448945 393.022205 131.632441 
+L 393.022205 47.137323 
+Q 393.022205 44.320819 387.205512 44.320819 
+L 314.49685 44.320819 
+Q 308.680157 44.320819 308.680157 47.137323 
+L 308.680157 131.632441 
+Q 308.680157 134.448945 314.49685 134.448945 
+z
+" clip-path="url(#p2650e4f717)" style="fill: #64748b; fill-opacity: 0.11; stroke: #64748b; stroke-width: 1.05; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 412.653543 134.448945 
+L 485.362205 134.448945 
+Q 491.178898 134.448945 491.178898 131.632441 
+L 491.178898 47.137323 
+Q 491.178898 44.320819 485.362205 44.320819 
+L 412.653543 44.320819 
+Q 406.83685 44.320819 406.83685 47.137323 
+L 406.83685 131.632441 
+Q 406.83685 134.448945 412.653543 134.448945 
+z
+" clip-path="url(#p2650e4f717)" style="fill: #858e98; fill-opacity: 0.11; stroke: #858e98; stroke-width: 1.05; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 90.311811 223.638236 
+L 419.924409 223.638236 
+Q 425.741102 223.638236 425.741102 220.821732 
+L 425.741102 180.92126 
+Q 425.741102 178.104756 419.924409 178.104756 
+L 90.311811 178.104756 
+Q 84.495118 178.104756 84.495118 180.92126 
+L 84.495118 220.821732 
+Q 84.495118 223.638236 90.311811 223.638236 
+z
+" clip-path="url(#p2650e4f717)" style="fill: #167d78; fill-opacity: 0.09; stroke: #167d78; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #20262e; font: 700 7px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="56.381102" y="72.465376" transform="rotate(-0 56.381102 72.465376)">Genetic support</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #327a4c; font: 700 6.3px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(35.559602 101.811584)">Supported for</text>
+    <text style="fill: #327a4c; font: 700 6.3px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(37.308345 108.466156)">prioritization</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 100.552147 89.384882 
+Q 105.460004 89.384882 109.361631 89.384882 
+" style="fill: none; stroke: #9aa3ad; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 106.561631 87.984882 
+L 109.361631 89.384882 
+L 106.561631 90.784882 
+z
+" style="fill: #9aa3ad; stroke: #9aa3ad; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="fill: #20262e; font: 700 7px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="154.537795" y="72.376783" transform="rotate(-0 154.537795 72.376783)">Tissue reproducibility</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #64748b; font: 700 6.3px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(115.865639 101.811584)">Independent confirmation</text>
+    <text style="fill: #64748b; font: 700 6.3px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(135.458147 108.466156)">inconclusive</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 198.70884 89.384882 
+Q 203.616697 89.384882 207.518324 89.384882 
+" style="fill: none; stroke: #9aa3ad; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 204.718324 87.984882 
+L 207.518324 89.384882 
+L 204.718324 90.784882 
+z
+" style="fill: #9aa3ad; stroke: #9aa3ad; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="fill: #20262e; font: 700 7px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="252.694488" y="72.376783" transform="rotate(-0 252.694488 72.376783)">Probe stability</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #b64a4a; font: 700 6.3px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="252.694488" y="105.10048" transform="rotate(-0 252.694488 105.10048)">Not established</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 296.865533 89.384882 
+Q 301.77339 89.384882 305.675017 89.384882 
+" style="fill: none; stroke: #9aa3ad; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 302.875017 87.984882 
+L 305.675017 89.384882 
+L 302.875017 90.784882 
+z
+" style="fill: #9aa3ad; stroke: #9aa3ad; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="fill: #20262e; font: 700 7px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="350.851181" y="72.42272" transform="rotate(-0 350.851181 72.42272)">Cell source</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #64748b; font: 700 6.3px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="350.851181" y="105.10048" transform="rotate(-0 350.851181 105.10048)">Unresolved</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 395.022225 89.384882 
+Q 399.930083 89.384882 403.83171 89.384882 
+" style="fill: none; stroke: #9aa3ad; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 401.03171 87.984882 
+L 403.83171 89.384882 
+L 401.03171 90.784882 
+z
+" style="fill: #9aa3ad; stroke: #9aa3ad; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <text style="fill: #20262e; font: 700 7px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(418.477483 68.722455)">Activated protein /</text>
+    <text style="fill: #20262e; font: 700 7px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(436.947093 76.116423)">activity</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #858e98; font: 700 6.3px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(431.858093 101.773194)">Untested in</text>
+    <text style="fill: #858e98; font: 700 6.3px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(428.705632 108.427766)">patient tissue</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #20262e; font: 700 7.2px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="255.11811" y="202.734496" transform="rotate(-0 255.11811 202.734496)">Genetically prioritized and biologically plausible; clinical qualification remains incomplete</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p2650e4f717">
+   <rect x="12.755906" y="4.889764" width="484.724409" height="234.708661"/>
+  </clipPath>
+ </defs>
+</svg>

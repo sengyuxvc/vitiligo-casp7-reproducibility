@@ -1,0 +1,15 @@
+parameter	value	rationale
+annotation_status	FROZEN_BEFORE_CASP7_LOCALIZATION	Prevents outcome-guided relabeling
+cell_types	Keratinocyte;Fibroblast;Endothelial;Vascular_mural;T_cell;NK_cell;Myeloid;Melanocyte;Mast_cell;Eccrine_epithelial	Broad reproducible skin compartments
+minimum_detected_genes	200	Matches both public processing workflows
+maximum_detected_genes	4000	Matches both public processing workflows and limits likely doublets
+maximum_mitochondrial_percent	25	Matches both public processing workflows
+normalization	log1p_counts_per_10000	Standard cell-level library-size normalization
+marker_score	mean_log_normalized_expression_of_six_positive_markers	Equal marker count per cell type
+minimum_detected_markers	2	Avoids single-marker labeling
+minimum_score_margin	0	Winning score must strictly exceed runner-up
+unassigned_rule	qc_fail_or_fewer_than_2_winner_markers_or_tied_top_score	Conservative ambiguity handling
+outcome_blinding	CASP7_not_extracted_scored_retained_or_output_during_annotation_QC	Annotation is independent of target-gene localization
+minimum_cells_per_donor_state_celltype	20	Frozen threshold for later donor-state pseudobulk
+minimum_complete_donor_pairs_per_dataset	3	Minimum for descriptive paired cell-type localization
+primary_celltype_localization_gene	CASP7	Chosen from genetics plus whole-sample scRNA direction before cell-type annotation

@@ -1,0 +1,8 @@
+evidence_item	result	interpretation
+Open Targets curated safety liabilities	0 records	No curated liability was returned; absence is not evidence of safety.
+DepMap essentiality flag	false	Indirect cancer-cell-line evidence only.
+gnomAD loss-of-function constraint	oe=0.696; 90% interval 0.496-0.993	CASP7 is not strongly loss-of-function constrained; this does not establish inhibitor safety.
+Mouse phenotype records	0 records	No curated record was returned; model coverage may be incomplete.
+Small-molecule tractability	Advanced Clinical; Structure with Ligand; High-Quality Ligand; High-Quality Pocket; Druggable Family	Supports chemical tractability, not selectivity or clinical efficacy.
+Clinical candidate	EMRICASAN (maximum Phase 2)	Emricasan is a broad caspase inhibitor, not a CASP7-selective clinical probe.
+Emricasan annotated targets	CASP1;CASP10;CASP12;CASP14;CASP2;CASP3;CASP4;CASP5;CASP6;CASP7;CASP8;CASP9	The broad target list prevents CASP7-specific efficacy or safety attribution.

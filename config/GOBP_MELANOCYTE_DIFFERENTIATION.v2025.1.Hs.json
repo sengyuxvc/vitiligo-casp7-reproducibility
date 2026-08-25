@@ -1,0 +1,3 @@
+{
+  "GOBP_MELANOCYTE_DIFFERENTIATION" : {"systematicName":"M15931","pmid":"","exactSource":"GO:0030318","geneSymbols":["ADAMTS20","ADAMTS9","BCL2","BLOC1S6","CITED1","EDN3","EDNRB","ENPP1","GLI3","GNA11","HPS4","KIT","KITLG","LRMDA","MEF2C","MITF","MREG","OCA2","OR51E2","RAB27A","SOX10","TYRP1","USP13","ZEB2"],"msigdbURL":"https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/GOBP_MELANOCYTE_DIFFERENTIATION","externalDetailsURL":["http://amigo.geneontology.org/amigo/term/GO:0030318"],"filteredBySimilarity":[],"externalNamesForSimilarTerms":[],"collection":"C5:GO:BP"}
+}

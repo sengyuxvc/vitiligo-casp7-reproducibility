@@ -1,0 +1,11 @@
+metric	value
+analysis_status	PASS
+primary_patients	22
+primary_samples	66
+score_genes	CASP7;RNASET2;SESN3
+normalization	edgeR_TMM_log2CPM_prior_count_2
+score_scaling	gene_z_across_66_samples_then_direction_mean
+primary_formula	directed_score ~ ordinal_state + (1 | subject_id)
+bootstrap_seed	20260811
+bootstrap_replicates	10000
+primary_model_singular	FALSE

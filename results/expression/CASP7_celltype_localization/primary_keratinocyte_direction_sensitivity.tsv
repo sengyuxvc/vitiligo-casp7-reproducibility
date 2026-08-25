@@ -1,0 +1,2 @@
+donors	positive_donors	negative_donors	exact_two_sided_sign_test_p	pooled_standardized_sign_flip_not_applicable
+10	5	5	1	log2CPM scales normalized separately by cohort

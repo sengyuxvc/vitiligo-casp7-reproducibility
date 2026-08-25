@@ -1,0 +1,12 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+.Rhistory
+.RData
+.Rproj.user/
+data/raw/
+data/processed/
+figures/generated/
+supplementary/generated/
+*.log

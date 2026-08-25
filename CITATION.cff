@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the repository and the associated article."
+title: "Vitiligo CASP7 tissue reproducibility analysis"
+type: software
+version: 1.0.0
+date-released: 2026-08-25
+repository-code: "https://github.com/sengyuxvc/vitiligo-casp7-reproducibility"
+authors:
+  - family-names: Sheng
+    given-names: Yu
+    orcid: "https://orcid.org/0009-0003-1624-3760"
+  - family-names: Zhou
+    given-names: Xun
+keywords:
+  - vitiligo
+  - CASP7
+  - colocalization
+  - transcriptomics
+  - reproducibility
+license: MIT

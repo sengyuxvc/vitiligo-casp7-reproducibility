@@ -1,0 +1,2 @@
+endpoint	n_patients	n_samples	beta_per_state	standard_error	degrees_of_freedom	ci95_lower	ci95_upper	p_value	cluster_bootstrap_replicates	cluster_bootstrap_ci95_lower	cluster_bootstrap_ci95_upper	random_intercept_variance	residual_variance	singular_fit
+directed_score_ordinal_state_slope	22	66	0.198828455136862	0.0831141017466321	42.9999999738934	0.0312128944956588	0.366444015778066	0.0211881070316266	10000	0.0251029326705755	0.363975517754128	0.0789150283993603	0.303949972002578	FALSE

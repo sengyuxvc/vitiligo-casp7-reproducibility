@@ -1,0 +1,2 @@
+gene_symbol	broad_cell_type	cohorts	donors	fixed_effect_log2CPM_difference	standard_error	ci95_lower	ci95_upper	z_statistic	p_value	cochran_Q	Q_df	Q_p_value	I2_percent	direction_consistent_both_cohorts
+CASP7	Keratinocyte	2	10	-0.0186864843121851	0.124861665002149	-0.263410850766102	0.226037882141731	-0.149657497454191	0.881034842545897	1.3635329714972	1	0.242926124047694	26.6611060455714	FALSE

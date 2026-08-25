@@ -1,0 +1,4 @@
+analysis	analysis_role	estimate_per_skin_state	standard_error	degrees_of_freedom	ci95_lower	ci95_upper	p_value	exact_sign_flip_p_value	permutations	singular_fit	interpretation
+original_frozen_random_intercept_mixed_model	original_supportive_model_retained	0.306793073786496	0.14700928633239	63.9999999978735	0.0131082630200111	0.600477884552981	0.0408857606968116			True	Random-intercept variance collapsed to zero; supportive trend only
+patient_fixed_effect_ordinal_model	post_hoc_singularity_sensitivity	0.3067930737864964	0.1522120837108717	43.0	-0.0001718480614310569	0.6137579956344239	0.050122773896103395			False	Within-patient state coefficient with patient indicators
+patient_level_linear_slope	post_hoc_singularity_sensitivity	0.3067930737864964	0.16112908020843048	21.0	-0.028293192203189543	0.6418793397761824	0.07070038146754361	0.06707429885864258	4194304.0	False	Mean of patient-level (lesional minus nonlesional)/2 slopes

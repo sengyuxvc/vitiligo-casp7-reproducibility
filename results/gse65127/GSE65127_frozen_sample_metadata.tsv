@@ -1,0 +1,41 @@
+gsm_accession	sample_title	source_id	subject_id	state_code	lesion_state	platform	analysis_inclusion	exclusion_reason
+GSM1587709	Healthy Volunteer [9001_S07_NST]	9001	HV-07	NST	healthy_control	GPL570	sensitivity_only	
+GSM1587710	Healthy Volunteer [9002_S01_NST]	9002	HV-01	NST	healthy_control	GPL570	sensitivity_only	
+GSM1587711	Healthy Volunteer [9003_S02_NST]	9003	HV-02	NST	healthy_control	GPL570	sensitivity_only	
+GSM1587712	Healthy Volunteer [9004_S03_NST]	9004	HV-03	NST	healthy_control	GPL570	sensitivity_only	
+GSM1587713	Healthy Volunteer [9005_S04_NST]	9005	HV-04	NST	healthy_control	GPL570	sensitivity_only	
+GSM1587714	Healthy Volunteer [9006_S05_NST]	9006	HV-05	NST	healthy_control	GPL570	sensitivity_only	
+GSM1587715	Healthy Volunteer [9007_S08_NST]	9007	HV-08	NST	healthy_control	GPL570	sensitivity_only	
+GSM1587716	Healthy Volunteer [9008_S09_NST]	9008	HV-09	NST	healthy_control	GPL570	sensitivity_only	
+GSM1587717	Healthy Volunteer [9009_S10_NST]	9009	HV-10	NST	healthy_control	GPL570	sensitivity_only	
+GSM1587718	Healthy Volunteer [9010_S06_NST]	9010	HV-06	NST	healthy_control	GPL570	sensitivity_only	
+GSM1587719	Lesional [9021_S11_LST]	9021	VIT-11	LST	lesional	GPL570	yes	
+GSM1587720	Lesional [9022_S12_LST]	9022	VIT-12	LST	lesional	GPL570	yes	
+GSM1587721	Lesional [9023_S13_LST]	9023	VIT-13	LST	lesional	GPL570	yes	
+GSM1587722	Lesional [9024_S14_LST]	9024	VIT-14	LST	lesional	GPL570	yes	
+GSM1587723	Lesional [9025_S15_LST]	9025	VIT-15	LST	lesional	GPL570	yes	
+GSM1587724	Lesional [9026_S16_LST]	9026	VIT-16	LST	lesional	GPL570	yes	
+GSM1587725	Lesional [9027_S17_LST]	9027	VIT-17	LST	lesional	GPL570	yes	
+GSM1587726	Lesional [9028_S18_LST]	9028	VIT-18	LST	lesional	GPL570	yes	
+GSM1587727	Lesional [9029_S19_LST]	9029	VIT-19	LST	lesional	GPL570	yes	
+GSM1587728	Lesional [9030_S20_LST]	9030	VIT-20	LST	lesional	GPL570	yes	
+GSM1587729	Non Lesional [9021_S11_NLST]	9021	VIT-11	NLST	nonlesional	GPL570	yes	
+GSM1587730	Non Lesional [9022_S12_NLST]	9022	VIT-12	NLST	nonlesional	GPL570	yes	
+GSM1587731	Non Lesional [9023_S13_NLST]	9023	VIT-13	NLST	nonlesional	GPL570	yes	
+GSM1587732	Non Lesional [9024_S14_NLST]	9024	VIT-14	NLST	nonlesional	GPL570	yes	
+GSM1587733	Non Lesional [9025_S15_NLST]	9025	VIT-15	NLST	nonlesional	GPL570	yes	
+GSM1587734	Non Lesional [9026_S16_NLST]	9026	VIT-16	NLST	nonlesional	GPL570	yes	
+GSM1587735	Non Lesional [9027_S17_NLST]	9027	VIT-17	NLST	nonlesional	GPL570	yes	
+GSM1587736	Non Lesional [9028_S18_NLST]	9028	VIT-18	NLST	nonlesional	GPL570	yes	
+GSM1587737	Non Lesional [9029_S19_NLST]	9029	VIT-19	NLST	nonlesional	GPL570	yes	
+GSM1587738	Non Lesional [9030_S20_NLST]	9030	VIT-20	NLST	nonlesional	GPL570	yes	
+GSM1587739	Peri-Lesional [9021_S11_PLST]	9021	VIT-11	PLST	perilesional	GPL570	yes	
+GSM1587740	Peri-Lesional [9022_S12_PLST]	9022	VIT-12	PLST	perilesional	GPL570	yes	
+GSM1587741	Peri-Lesional [9023_S13_PLST]	9023	VIT-13	PLST	perilesional	GPL570	yes	
+GSM1587742	Peri-Lesional [9024_S14_PLST]	9024	VIT-14	PLST	perilesional	GPL570	yes	
+GSM1587743	Peri-Lesional [9025_S15_PLST]	9025	VIT-15	PLST	perilesional	GPL570	yes	
+GSM1587744	Peri-Lesional [9026_S16_PLST]	9026	VIT-16	PLST	perilesional	GPL570	yes	
+GSM1587745	Peri-Lesional [9027_S17_PLST]	9027	VIT-17	PLST	perilesional	GPL570	yes	
+GSM1587746	Peri-Lesional [9028_S18_PLST]	9028	VIT-18	PLST	perilesional	GPL570	yes	
+GSM1587747	Peri-Lesional [9029_S19_PLST]	9029	VIT-19	PLST	perilesional	GPL570	yes	
+GSM1587748	Peri-Lesional [9030_S20_PLST]	9030	VIT-20	PLST	perilesional	GPL570	yes	

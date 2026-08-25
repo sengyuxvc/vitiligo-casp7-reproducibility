@@ -1,0 +1,11 @@
+safety_domain	classification	interpretation
+intended indication	signal detected	Vitiligo association is expected and is not a safety liability.
+target biomarker	signal detected	A serum caspase-7-level association supports target biology but not inhibitor safety.
+infection	no signal in queried resources	Limited to three shared/representative variants in GWAS Catalog.
+malignancy	no signal in queried resources	Limited registry scan; no cross-trait colocalization was possible.
+autoimmune/inflammatory other than vitiligo	no signal in queried resources	Absence of a catalogued lead-variant association is not evidence of safety.
+hematological	no signal in queried resources	Limited registry scan; quantitative blood-trait summary statistics were not tested.
+cardiovascular/metabolic	no signal in queried resources	Limited registry scan; broad phenome coverage was unavailable.
+neuropsychiatric	no signal in queried resources	Limited registry scan; broad phenome coverage was unavailable.
+reproductive/developmental	data unavailable	No interpretable human on-target dataset was identified.
+cross-trait colocalization	not interpretable as on-target safety	Compatible full summary statistics were not assembled; nearby hits would not suffice.

@@ -1,0 +1,4 @@
+metric	value	interpretation
+candidate_genes	5	direction-resolved genes entering official QTL credible-set crosscheck
+t1_locked_genes	5	non-MHC genes with primary SuSiE H4 >= 0.80 and official QTL credible-set concordance
+expression_gate	GO	GO requires at least 3 unique direction-resolved non-MHC T1_locked genes

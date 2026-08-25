@@ -1,0 +1,4 @@
+probe_id	legacy_transcript	legacy_refseq	legacy_role	modern_claim_gate
+ILMN_1730332	beta	NM_033340.2	nonpositive_sensitivity	transcript-specific only if exact 50-mer maps uniquely to a strict subset of current CASP7 transcripts and has no genomic off-target
+ILMN_2362974	delta	NM_033338.4	nonpositive_sensitivity	transcript-specific only if exact 50-mer maps uniquely to a strict subset of current CASP7 transcripts and has no genomic off-target
+ILMN_2373763	gamma	NM_033339.3	positive_sensitivity	transcript-specific only if exact 50-mer maps uniquely to a strict subset of current CASP7 transcripts and has no genomic off-target

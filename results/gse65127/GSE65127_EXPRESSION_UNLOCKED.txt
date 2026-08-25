@@ -1,0 +1,1 @@
+PASS: metadata, pairing, platform, and probe mapping were frozen before expression analysis.

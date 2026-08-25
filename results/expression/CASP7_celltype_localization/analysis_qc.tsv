@@ -1,0 +1,10 @@
+metric	value
+status	PASS
+target_gene	CASP7
+primary_cell_type	Keratinocyte
+biological_unit	donor
+minimum_cells	20
+minimum_pairs	3
+normalization	edgeR_TMM_log2CPM_prior_count_2_within_dataset_and_celltype
+small_sample_test	exhaustive_two_sided_sign_flip
+cell_pseudoreplication	not_used

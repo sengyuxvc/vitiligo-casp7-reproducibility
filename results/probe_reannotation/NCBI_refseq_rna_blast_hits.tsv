@@ -1,0 +1,32 @@
+probe_id	subject_accession	subject_title	subject_is_CASP7	alignment_length	identity_count	identity_fraction	query_coverage_fraction	evalue	bit_score	is_exact_full_length
+ILMN_2362974	XM_011540260	PREDICTED: Homo sapiens caspase 7 (CASP7), transcript variant X3, mRNA	1	50	50	1.0	1.0	1.8928e-18	93.4528	1
+ILMN_2362974	NM_001320911	Homo sapiens caspase 7 (CASP7), transcript variant h, mRNA	1	50	50	1.0	1.0	1.8928e-18	93.4528	1
+ILMN_2362974	XM_017016763	PREDICTED: Homo sapiens caspase 7 (CASP7), transcript variant X1, mRNA	1	50	50	1.0	1.0	1.8928e-18	93.4528	1
+ILMN_2362974	XM_054366904	PREDICTED: Homo sapiens caspase 7 (CASP7), transcript variant X2, mRNA	1	50	50	1.0	1.0	1.8928e-18	93.4528	1
+ILMN_2362974	XM_006718017	PREDICTED: Homo sapiens caspase 7 (CASP7), transcript variant X2, mRNA	1	50	50	1.0	1.0	1.8928e-18	93.4528	1
+ILMN_2362974	NM_033340	Homo sapiens caspase 7 (CASP7), transcript variant b, mRNA	1	50	50	1.0	1.0	1.8928e-18	93.4528	1
+ILMN_2362974	NM_033338	Homo sapiens caspase 7 (CASP7), transcript variant d, mRNA	1	50	50	1.0	1.0	1.8928e-18	93.4528	1
+ILMN_2362974	XM_054366903	PREDICTED: Homo sapiens caspase 7 (CASP7), transcript variant X1, mRNA	1	50	50	1.0	1.0	1.8928e-18	93.4528	1
+ILMN_2362974	XM_054366905	PREDICTED: Homo sapiens caspase 7 (CASP7), transcript variant X3, mRNA	1	50	50	1.0	1.0	1.8928e-18	93.4528	1
+ILMN_2362974	NM_001267058	Homo sapiens caspase 7 (CASP7), transcript variant g, mRNA	1	50	50	1.0	1.0	1.8928e-18	93.4528	1
+ILMN_2362974	NM_033339	Homo sapiens caspase 7 (CASP7), transcript variant c, mRNA	1	50	50	1.0	1.0	1.8928e-18	93.4528	1
+ILMN_2362974	NM_001267057	Homo sapiens caspase 7 (CASP7), transcript variant f, mRNA	1	50	50	1.0	1.0	1.8928e-18	93.4528	1
+ILMN_2362974	NM_001267056	Homo sapiens caspase 7 (CASP7), transcript variant e, mRNA	1	50	50	1.0	1.0	1.8928e-18	93.4528	1
+ILMN_2362974	NM_001227	Homo sapiens caspase 7 (CASP7), transcript variant a, mRNA	1	50	50	1.0	1.0	1.8928e-18	93.4528	1
+ILMN_1730332	NM_001320911	Homo sapiens caspase 7 (CASP7), transcript variant h, mRNA	1	50	50	1.0	1.0	1.8928e-18	93.4528	1
+ILMN_1730332	NM_033340	Homo sapiens caspase 7 (CASP7), transcript variant b, mRNA	1	50	50	1.0	1.0	1.8928e-18	93.4528	1
+ILMN_1730332	NM_001267056	Homo sapiens caspase 7 (CASP7), transcript variant e, mRNA	1	50	50	1.0	1.0	1.8928e-18	93.4528	1
+ILMN_2373763	XM_011540260	PREDICTED: Homo sapiens caspase 7 (CASP7), transcript variant X3, mRNA	1	50	50	1.0	1.0	1.8928e-18	93.4528	1
+ILMN_2373763	NM_001320911	Homo sapiens caspase 7 (CASP7), transcript variant h, mRNA	1	50	50	1.0	1.0	1.8928e-18	93.4528	1
+ILMN_2373763	XM_017016763	PREDICTED: Homo sapiens caspase 7 (CASP7), transcript variant X1, mRNA	1	50	50	1.0	1.0	1.8928e-18	93.4528	1
+ILMN_2373763	XM_054366904	PREDICTED: Homo sapiens caspase 7 (CASP7), transcript variant X2, mRNA	1	50	50	1.0	1.0	1.8928e-18	93.4528	1
+ILMN_2373763	XM_006718017	PREDICTED: Homo sapiens caspase 7 (CASP7), transcript variant X2, mRNA	1	50	50	1.0	1.0	1.8928e-18	93.4528	1
+ILMN_2373763	NM_033340	Homo sapiens caspase 7 (CASP7), transcript variant b, mRNA	1	50	50	1.0	1.0	1.8928e-18	93.4528	1
+ILMN_2373763	NM_033338	Homo sapiens caspase 7 (CASP7), transcript variant d, mRNA	1	50	50	1.0	1.0	1.8928e-18	93.4528	1
+ILMN_2373763	XM_054366903	PREDICTED: Homo sapiens caspase 7 (CASP7), transcript variant X1, mRNA	1	50	50	1.0	1.0	1.8928e-18	93.4528	1
+ILMN_2373763	XM_054366905	PREDICTED: Homo sapiens caspase 7 (CASP7), transcript variant X3, mRNA	1	50	50	1.0	1.0	1.8928e-18	93.4528	1
+ILMN_2373763	NM_001267058	Homo sapiens caspase 7 (CASP7), transcript variant g, mRNA	1	50	50	1.0	1.0	1.8928e-18	93.4528	1
+ILMN_2373763	NM_033339	Homo sapiens caspase 7 (CASP7), transcript variant c, mRNA	1	50	50	1.0	1.0	1.8928e-18	93.4528	1
+ILMN_2373763	NM_001267057	Homo sapiens caspase 7 (CASP7), transcript variant f, mRNA	1	50	50	1.0	1.0	1.8928e-18	93.4528	1
+ILMN_2373763	NM_001267056	Homo sapiens caspase 7 (CASP7), transcript variant e, mRNA	1	50	50	1.0	1.0	1.8928e-18	93.4528	1
+ILMN_2373763	NM_001227	Homo sapiens caspase 7 (CASP7), transcript variant a, mRNA	1	50	50	1.0	1.0	1.8928e-18	93.4528	1

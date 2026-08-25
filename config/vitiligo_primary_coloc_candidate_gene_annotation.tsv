@@ -1,0 +1,13 @@
+gene_id	gene_symbol	gene_name	biotype	annotation_status	annotation_source	access_date
+ENSG00000026297	RNASET2	ribonuclease T2	protein_coding	resolved	MyGene.info v3 gene endpoint	2026-08-11
+ENSG00000101440	ASIP	agouti signaling protein	protein_coding	resolved	MyGene.info v3 gene endpoint	2026-08-11
+ENSG00000112182	BACH2	BACH transcriptional regulator 2	protein_coding	resolved	MyGene.info v3 gene endpoint	2026-08-11
+ENSG00000127666	TICAM1	TIR domain containing adaptor molecule 1	protein_coding	resolved	MyGene.info v3 gene endpoint	2026-08-11
+ENSG00000128731	HERC2	HECT and RLD domain containing E3 ubiquitin protein ligase 2	protein_coding	resolved	MyGene.info v3 gene endpoint	2026-08-11
+ENSG00000140995	DEF8	differentially expressed in FDCP 8 homolog	protein_coding	resolved	MyGene.info v3 gene endpoint	2026-08-11
+ENSG00000142599	RERE	arginine-glutamic acid dipeptide repeats	protein_coding	resolved	MyGene.info v3 gene endpoint	2026-08-11
+ENSG00000149212	SESN3	sestrin 3	protein_coding	resolved	MyGene.info v3 gene endpoint	2026-08-11
+ENSG00000165806	CASP7	caspase 7	protein_coding	resolved	MyGene.info v3 gene endpoint	2026-08-11
+ENSG00000232912	RERE-AS1	RERE antisense RNA 1	lncRNA	resolved	MyGene.info v3 gene endpoint	2026-08-11
+ENSG00000251194		novel transcript	lncRNA	unresolved_no_display_name	Ensembl REST lookup/id GRCh38 version 2	2026-08-11
+ENSG00000258657	GZMH-AS1	GZMH antisense RNA 1	lncRNA	resolved	MyGene.info v3 gene endpoint	2026-08-11

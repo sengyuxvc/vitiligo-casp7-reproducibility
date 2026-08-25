@@ -1,0 +1,4 @@
+study	pmid	accession	design	expression_available	analysis_role	reversal_eligible	reason
+Goldstein 2021	32800877	GSE150954	NBUVB-treated versus untreated patient groups; laser-captured hair-follicle bulge precursors	yes	exploratory treatment-associated compartment-specific comparison	no	not declared as paired pre/post treatment; no untreated healthy comparator
+Yang 2021	33815367	not identified	baseline lesional/nonlesional RNA-seq followed by 6-month NBUVB plus tacrolimus response classification	no public gene-level matrix located	predictive-response literature only	no	expression was measured at baseline, not after treatment
+Abdolahzadeh 2022	35892236	not identified	baseline lesion RNA-seq in 11 patients followed by response to epidermal-cell transplantation	no public gene-level matrix located	predictive-response literature only	no	expression was measured before transplantation

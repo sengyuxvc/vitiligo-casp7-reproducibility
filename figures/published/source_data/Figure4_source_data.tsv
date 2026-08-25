@@ -1,0 +1,10 @@
+panel	source_table	evidence_layer	status_label	status_key	evidence_summary
+a	core_evidence_chain	Genetic support	"Supported for
+prioritization"	supported	Direction-concordant skin and CD4 eQTL evidence
+a	core_evidence_chain	Tissue reproducibility	"Independent confirmation
+inconclusive"	technically unresolved	Discovery was model-sensitive; both estimates positive; neither met criterion
+a	core_evidence_chain	Probe stability	Not established	not supported	One non-primary probe was positive; transcript coverage differed
+a	core_evidence_chain	Cell source	Unresolved	technically unresolved	Keratinocytes testable; melanocyte and CD4 hypotheses untestable
+a	core_evidence_chain	"Activated protein /
+activity"	"Untested in
+patient tissue"	not tested	No cleaved CASP7, substrate-cleavage, or activity measurement

@@ -1,0 +1,11 @@
+metric	value
+analysis_status	PASS
+datasets	GSE298871;GSE203262
+biological_unit	donor
+score_genes	CASP7;RNASET2;SESN3
+normalization	edgeR_TMM_log2CPM_prior_count_2
+within_dataset_scaling	gene_z_then_risk_direction_mean
+primary_contrast	lesional_minus_nonlesional_within_donor
+small_sample_test	exhaustive_two_sided_sign_flip_on_mean_paired_difference
+meta_analysis	inverse_variance_fixed_effect_with_Q_and_I2
+cell_level_pseudoreplication	not_used
